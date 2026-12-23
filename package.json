@@ -108,5 +108,8 @@
       "test/assertions/*",
       "*-css.js"
     ]
+  },
+  "overrides": {
+    "koa": "^3.3.1"
   }
 }
